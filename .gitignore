@@ -1,0 +1,26 @@
+# Зависимости и сборка фронтенда
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Переменные окружения и секреты БД
+.env
+.env.*
+!.env.example
+api/config.php
+
+# Редакторы и ОС
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
