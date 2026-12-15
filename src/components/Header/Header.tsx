@@ -7,6 +7,7 @@ const NAV_ITEMS = [
     { to: '/auth', label: '3. Вход / Регистрация' },
     { to: '/twitter', label: '4. Минитвиттер' },
     { to: '/quiz', label: '5. Веб-тест' },
+    { to: 'https://tilda.ws', label: '6. Tilda Задание' },
     { to: '/template', label: '7. Шаблон' },
 ];
 
@@ -32,16 +33,6 @@ export function Header() {
                                 </NavLink>
                             </li>
                         ))}
-                        <li>
-                            <a
-                                href="https://tilda.ws"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className={styles.link}
-                            >
-                                6. Tilda Задание 6
-                            </a>
-                        </li>
                     </ul>
                 </nav>
             </div>
