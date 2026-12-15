@@ -11,7 +11,7 @@ export function Layout() {
                 <Outlet />
             </main>
             <footer className={styles.footer}>
-                Учебный проект по веб-программированию • {new Date().getFullYear()}
+                2026
             </footer>
         </div>
     );

@@ -1,11 +1,9 @@
-/* src/app/Layout.module.css */
-.wrapper {
+.wrapper{
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: #f9fafb;
+  background-color: rgba(103, 13, 142, 0.6);
 }
-
 .main {
   flex: 1;
   width: 100%;
@@ -18,7 +16,7 @@
   text-align: center;
   padding: 2rem;
   font-size: 1.3rem;
-  color: #6b7280;
-  border-top: 1px solid #e5e7eb;
-  background-color: #ffffff;
+  color: #f3d917;
+  border-top: 1px solid #6a1672;
+  background-color: #000000;
 }
